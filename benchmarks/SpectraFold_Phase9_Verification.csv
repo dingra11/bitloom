@@ -1,0 +1,5 @@
+condition,package_bytes,adapter_included_bytes,offset_included_bytes,percent_of_full,absolute_size_pass,relative_size_pass,correct_of_800,consistent_of_200,n,original_correct,original_A,original_pct,consistent_pct,balanced_pct,pick_A_pct,pick_B_pct,pick_C_pct,pick_D_pct,wiki_tokens,wiki_nll,wiki_ppl,accuracy_pass,ppl_pass,all_pass
+rank6_1536,630581887,1667846,0,39.995442,True,True,677,163,200,166,60,83.0,81.5,84.625,26.375,24.25,24.25,25.125,4064,3.1828404298917516,24.115153766672474,False,True,False
+rank6_1536_cal,630581903,1667846,16,39.995443,True,True,678,162,200,166,60,83.0,81.0,84.75,26.375,24.25,24.625,24.75,4064,3.1828404298917516,24.115153766672474,False,True,False
+rank6_3072,630581887,1667846,0,39.995442,True,True,669,159,200,164,58,82.0,79.5,83.625,25.875,24.0,26.0,24.125,4064,3.1652730956790953,23.69521420991814,False,True,False
+rank6_3072_cal,630581903,1667846,16,39.995443,True,True,673,159,200,164,58,82.0,79.5,84.125,25.75,24.25,25.625,24.375,4064,3.1652730956790953,23.69521420991814,False,True,False

@@ -1,0 +1,997 @@
+{
+  "plan": {
+    "model.embed_tokens.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.0.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.0.self_attn.k_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.0.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.0.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.0.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.0.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.0.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.1.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.1.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.1.self_attn.v_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.1.self_attn.o_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.1.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.1.mlp.up_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.1.mlp.down_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.2.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.2.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.2.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.2.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.2.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.2.mlp.up_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.2.mlp.down_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.3.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.3.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.3.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.3.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.3.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.3.mlp.up_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.3.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.4.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.4.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.4.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.4.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.4.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.4.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.4.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.5.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.5.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.5.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.5.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.5.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.5.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.5.mlp.down_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.6.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.6.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.6.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.6.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.6.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.6.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.6.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.7.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.7.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.7.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.7.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.7.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.7.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.7.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.8.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.8.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.8.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.8.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.8.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.8.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.8.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.9.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.9.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.9.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.9.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.9.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.9.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.9.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.10.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.10.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.10.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.10.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.10.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.10.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.10.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.11.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.11.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.11.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.11.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.11.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.11.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.11.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.12.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.12.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.12.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.12.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.12.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.12.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.12.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.13.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.13.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.13.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.13.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.13.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.13.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.13.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.14.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.14.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.14.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.14.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.14.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.14.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.14.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.15.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.15.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.15.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.15.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.15.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.15.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.15.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.16.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.16.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.16.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.16.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.16.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.16.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.16.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.17.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.17.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.17.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.17.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.17.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.17.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.17.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.18.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.18.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.18.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.18.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.18.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.18.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.18.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.19.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.19.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.19.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.19.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.19.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.19.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.19.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.20.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.20.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.20.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.20.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.20.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.20.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.20.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.21.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.21.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.21.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.21.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.21.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.21.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.21.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.22.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.22.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.22.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.22.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.22.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.22.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.22.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.23.self_attn.q_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.23.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.23.self_attn.v_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.23.self_attn.o_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.23.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.23.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.23.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.24.self_attn.q_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.24.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.24.self_attn.v_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.24.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.24.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.24.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.24.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.25.self_attn.q_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.25.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.25.self_attn.v_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.25.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.25.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.25.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.25.mlp.down_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.26.self_attn.q_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.26.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.26.self_attn.v_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.26.self_attn.o_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.26.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.26.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.26.mlp.down_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.27.self_attn.q_proj.weight": [
+      true,
+      0.0
+    ],
+    "model.layers.27.self_attn.k_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.27.self_attn.v_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.27.self_attn.o_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.27.mlp.gate_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.27.mlp.up_proj.weight": [
+      false,
+      0.0
+    ],
+    "model.layers.27.mlp.down_proj.weight": [
+      true,
+      0.0
+    ]
+  },
+  "proxy": {
+    "model.layers.0.self_attn.q_proj.weight": 0.19813093331693657,
+    "model.layers.0.self_attn.k_proj.weight": 0.3098780341389285,
+    "model.layers.0.self_attn.v_proj.weight": 0.3648967588956216,
+    "model.layers.0.self_attn.o_proj.weight": 0.28772998144922085,
+    "model.layers.0.mlp.gate_proj.weight": 0.20149516259959943,
+    "model.layers.0.mlp.up_proj.weight": 0.2280123866816395,
+    "model.layers.0.mlp.down_proj.weight": 0.226324629302974,
+    "model.layers.1.self_attn.q_proj.weight": 0.2070629466038843,
+    "model.layers.1.self_attn.k_proj.weight": 0.19591220093701625,
+    "model.layers.1.self_attn.v_proj.weight": 0.2508227323983051,
+    "model.layers.1.self_attn.o_proj.weight": 0.40784449415078977,
+    "model.layers.1.mlp.gate_proj.weight": 0.17993446766086055,
+    "model.layers.1.mlp.up_proj.weight": 0.576607872663572,
+    "model.layers.1.mlp.down_proj.weight": 5.070232854371249,
+    "model.layers.2.self_attn.q_proj.weight": 0.22045880367354767,
+    "model.layers.2.self_attn.k_proj.weight": 0.21440929903397096,
+    "model.layers.2.self_attn.v_proj.weight": 0.28223425880729697,
+    "model.layers.2.self_attn.o_proj.weight": 0.20302601831080516,
+    "model.layers.2.mlp.gate_proj.weight": 0.1873896659120528,
+    "model.layers.2.mlp.up_proj.weight": 0.48759725500298684,
+    "model.layers.2.mlp.down_proj.weight": 6.101316310233756,
+    "model.layers.3.self_attn.q_proj.weight": 0.2337374985050605,
+    "model.layers.3.self_attn.k_proj.weight": 0.2243162491520494,
+    "model.layers.3.self_attn.v_proj.weight": 0.34899818870692295,
+    "model.layers.3.self_attn.o_proj.weight": 0.20918114039026114,
+    "model.layers.3.mlp.gate_proj.weight": 0.16966276935575156,
+    "model.layers.3.mlp.up_proj.weight": 0.3982862700516908,
+    "model.layers.3.mlp.down_proj.weight": 0.35433972485359555,
+    "model.layers.4.self_attn.q_proj.weight": 0.22659967999810743,
+    "model.layers.4.self_attn.k_proj.weight": 0.21432815477008033,
+    "model.layers.4.self_attn.v_proj.weight": 0.35051932128573465,
+    "model.layers.4.self_attn.o_proj.weight": 0.2054354131593499,
+    "model.layers.4.mlp.gate_proj.weight": 0.1790481211762645,
+    "model.layers.4.mlp.up_proj.weight": 0.3227562162805277,
+    "model.layers.4.mlp.down_proj.weight": 0.3215603021668644,
+    "model.layers.5.self_attn.q_proj.weight": 0.23814157375965464,
+    "model.layers.5.self_attn.k_proj.weight": 0.2408211605084735,
+    "model.layers.5.self_attn.v_proj.weight": 0.44137469700545207,
+    "model.layers.5.self_attn.o_proj.weight": 0.22826771171502402,
+    "model.layers.5.mlp.gate_proj.weight": 0.17791647516004774,
+    "model.layers.5.mlp.up_proj.weight": 0.31542751187865525,
+    "model.layers.5.mlp.down_proj.weight": 0.36395884472044154,
+    "model.layers.6.self_attn.q_proj.weight": 0.24498978870178892,
+    "model.layers.6.self_attn.k_proj.weight": 0.2402988876796757,
+    "model.layers.6.self_attn.v_proj.weight": 0.4585215772346258,
+    "model.layers.6.self_attn.o_proj.weight": 0.23005340017494433,
+    "model.layers.6.mlp.gate_proj.weight": 0.19286469548562457,
+    "model.layers.6.mlp.up_proj.weight": 0.24159391792309598,
+    "model.layers.6.mlp.down_proj.weight": 0.21024597935958061,
+    "model.layers.7.self_attn.q_proj.weight": 0.24788625203999767,
+    "model.layers.7.self_attn.k_proj.weight": 0.2266642631258154,
+    "model.layers.7.self_attn.v_proj.weight": 0.3729193579168822,
+    "model.layers.7.self_attn.o_proj.weight": 0.20836812563605045,
+    "model.layers.7.mlp.gate_proj.weight": 0.20209720532226783,
+    "model.layers.7.mlp.up_proj.weight": 0.24590562382546563,
+    "model.layers.7.mlp.down_proj.weight": 0.21619771442746727,
+    "model.layers.8.self_attn.q_proj.weight": 0.2702475472581031,
+    "model.layers.8.self_attn.k_proj.weight": 0.2320109246391819,
+    "model.layers.8.self_attn.v_proj.weight": 0.35877119021195625,
+    "model.layers.8.self_attn.o_proj.weight": 0.22396069929528017,
+    "model.layers.8.mlp.gate_proj.weight": 0.1940129023398733,
+    "model.layers.8.mlp.up_proj.weight": 0.249074383424714,
+    "model.layers.8.mlp.down_proj.weight": 0.2117840835439192,
+    "model.layers.9.self_attn.q_proj.weight": 0.28642290860989394,
+    "model.layers.9.self_attn.k_proj.weight": 0.2372052498377674,
+    "model.layers.9.self_attn.v_proj.weight": 0.3716555097658623,
+    "model.layers.9.self_attn.o_proj.weight": 0.21583922337894562,
+    "model.layers.9.mlp.gate_proj.weight": 0.19865601054283374,
+    "model.layers.9.mlp.up_proj.weight": 0.23748002657399853,
+    "model.layers.9.mlp.down_proj.weight": 0.21179302439416908,
+    "model.layers.10.self_attn.q_proj.weight": 0.24497466560459769,
+    "model.layers.10.self_attn.k_proj.weight": 0.21767687050545534,
+    "model.layers.10.self_attn.v_proj.weight": 0.34940873380347903,
+    "model.layers.10.self_attn.o_proj.weight": 0.2078278527386743,
+    "model.layers.10.mlp.gate_proj.weight": 0.19793834862320778,
+    "model.layers.10.mlp.up_proj.weight": 0.24371606905899296,
+    "model.layers.10.mlp.down_proj.weight": 0.21867610815411329,
+    "model.layers.11.self_attn.q_proj.weight": 0.2724777107916049,
+    "model.layers.11.self_attn.k_proj.weight": 0.23122338359173314,
+    "model.layers.11.self_attn.v_proj.weight": 0.35343248528281274,
+    "model.layers.11.self_attn.o_proj.weight": 0.20872541846207893,
+    "model.layers.11.mlp.gate_proj.weight": 0.1904607266453163,
+    "model.layers.11.mlp.up_proj.weight": 0.2504969643540534,
+    "model.layers.11.mlp.down_proj.weight": 0.2175027125296114,
+    "model.layers.12.self_attn.q_proj.weight": 0.256738606019252,
+    "model.layers.12.self_attn.k_proj.weight": 0.2396866210433868,
+    "model.layers.12.self_attn.v_proj.weight": 0.2978910452819093,
+    "model.layers.12.self_attn.o_proj.weight": 0.21949188688415092,
+    "model.layers.12.mlp.gate_proj.weight": 0.20024968061439533,
+    "model.layers.12.mlp.up_proj.weight": 0.25134684148803704,
+    "model.layers.12.mlp.down_proj.weight": 0.23178464786523784,
+    "model.layers.13.self_attn.q_proj.weight": 0.2576250112549901,
+    "model.layers.13.self_attn.k_proj.weight": 0.22399652571074072,
+    "model.layers.13.self_attn.v_proj.weight": 0.34213938588054077,
+    "model.layers.13.self_attn.o_proj.weight": 0.2124790301158698,
+    "model.layers.13.mlp.gate_proj.weight": 0.19887721420961685,
+    "model.layers.13.mlp.up_proj.weight": 0.2402581951076208,
+    "model.layers.13.mlp.down_proj.weight": 0.2198293507538666,
+    "model.layers.14.self_attn.q_proj.weight": 0.2642422314787122,
+    "model.layers.14.self_attn.k_proj.weight": 0.2572105018706557,
+    "model.layers.14.self_attn.v_proj.weight": 0.3454617887026525,
+    "model.layers.14.self_attn.o_proj.weight": 0.22557076895274206,
+    "model.layers.14.mlp.gate_proj.weight": 0.20389047241223862,
+    "model.layers.14.mlp.up_proj.weight": 0.24770705767024628,
+    "model.layers.14.mlp.down_proj.weight": 0.22610966877163838,
+    "model.layers.15.self_attn.q_proj.weight": 0.22795855148330335,
+    "model.layers.15.self_attn.k_proj.weight": 0.2218820625303524,
+    "model.layers.15.self_attn.v_proj.weight": 0.4085392661013935,
+    "model.layers.15.self_attn.o_proj.weight": 0.21171112012571877,
+    "model.layers.15.mlp.gate_proj.weight": 0.20096387033677934,
+    "model.layers.15.mlp.up_proj.weight": 0.24802880638961367,
+    "model.layers.15.mlp.down_proj.weight": 0.22999754439179326,
+    "model.layers.16.self_attn.q_proj.weight": 0.26157969473826753,
+    "model.layers.16.self_attn.k_proj.weight": 0.22702542990117813,
+    "model.layers.16.self_attn.v_proj.weight": 0.32875968258295457,
+    "model.layers.16.self_attn.o_proj.weight": 0.22608754750116877,
+    "model.layers.16.mlp.gate_proj.weight": 0.202267953005638,
+    "model.layers.16.mlp.up_proj.weight": 0.26748404939167836,
+    "model.layers.16.mlp.down_proj.weight": 0.22762739359830853,
+    "model.layers.17.self_attn.q_proj.weight": 0.2328550630940953,
+    "model.layers.17.self_attn.k_proj.weight": 0.21558498634587786,
+    "model.layers.17.self_attn.v_proj.weight": 0.34384163160525516,
+    "model.layers.17.self_attn.o_proj.weight": 0.21259161881052163,
+    "model.layers.17.mlp.gate_proj.weight": 0.2132851647171168,
+    "model.layers.17.mlp.up_proj.weight": 0.2738672205972479,
+    "model.layers.17.mlp.down_proj.weight": 0.227790487862172,
+    "model.layers.18.self_attn.q_proj.weight": 0.25550240724141504,
+    "model.layers.18.self_attn.k_proj.weight": 0.21924175822265532,
+    "model.layers.18.self_attn.v_proj.weight": 0.3186640265107199,
+    "model.layers.18.self_attn.o_proj.weight": 0.21564784011578642,
+    "model.layers.18.mlp.gate_proj.weight": 0.21363975774572033,
+    "model.layers.18.mlp.up_proj.weight": 0.2724828048669541,
+    "model.layers.18.mlp.down_proj.weight": 0.24179114439989113,
+    "model.layers.19.self_attn.q_proj.weight": 0.26701787822027806,
+    "model.layers.19.self_attn.k_proj.weight": 0.22995058343164812,
+    "model.layers.19.self_attn.v_proj.weight": 0.3960688275112942,
+    "model.layers.19.self_attn.o_proj.weight": 0.2134542863127626,
+    "model.layers.19.mlp.gate_proj.weight": 0.20541191980110599,
+    "model.layers.19.mlp.up_proj.weight": 0.27492876175049574,
+    "model.layers.19.mlp.down_proj.weight": 0.2524992475182908,
+    "model.layers.20.self_attn.q_proj.weight": 0.2806001539682036,
+    "model.layers.20.self_attn.k_proj.weight": 0.20008553652405098,
+    "model.layers.20.self_attn.v_proj.weight": 0.35020593785753656,
+    "model.layers.20.self_attn.o_proj.weight": 0.20451963632494857,
+    "model.layers.20.mlp.gate_proj.weight": 0.19954983399730106,
+    "model.layers.20.mlp.up_proj.weight": 0.25470366832965174,
+    "model.layers.20.mlp.down_proj.weight": 0.23244360622149385,
+    "model.layers.21.self_attn.q_proj.weight": 0.2638400561188955,
+    "model.layers.21.self_attn.k_proj.weight": 0.20519881030586806,
+    "model.layers.21.self_attn.v_proj.weight": 0.31230347274185943,
+    "model.layers.21.self_attn.o_proj.weight": 0.2598449327997302,
+    "model.layers.21.mlp.gate_proj.weight": 0.2117150886705662,
+    "model.layers.21.mlp.up_proj.weight": 0.2551239476740125,
+    "model.layers.21.mlp.down_proj.weight": 0.2412311634411984,
+    "model.layers.22.self_attn.q_proj.weight": 0.2784896685308044,
+    "model.layers.22.self_attn.k_proj.weight": 0.21354787225965938,
+    "model.layers.22.self_attn.v_proj.weight": 0.33903723407314473,
+    "model.layers.22.self_attn.o_proj.weight": 0.2092126870172861,
+    "model.layers.22.mlp.gate_proj.weight": 0.20821892560262592,
+    "model.layers.22.mlp.up_proj.weight": 0.270804378162345,
+    "model.layers.22.mlp.down_proj.weight": 0.23555171304634465,
+    "model.layers.23.self_attn.q_proj.weight": 0.31831100277589924,
+    "model.layers.23.self_attn.k_proj.weight": 0.22901386674822394,
+    "model.layers.23.self_attn.v_proj.weight": 0.3713693335841597,
+    "model.layers.23.self_attn.o_proj.weight": 0.38933009589933515,
+    "model.layers.23.mlp.gate_proj.weight": 0.1943987839282285,
+    "model.layers.23.mlp.up_proj.weight": 0.26087208112549426,
+    "model.layers.23.mlp.down_proj.weight": 0.21766945493185522,
+    "model.layers.24.self_attn.q_proj.weight": 0.2977573751983736,
+    "model.layers.24.self_attn.k_proj.weight": 0.23215570697342267,
+    "model.layers.24.self_attn.v_proj.weight": 0.2789937356635752,
+    "model.layers.24.self_attn.o_proj.weight": 0.27338813843929827,
+    "model.layers.24.mlp.gate_proj.weight": 0.1930326386462636,
+    "model.layers.24.mlp.up_proj.weight": 0.24076965487874472,
+    "model.layers.24.mlp.down_proj.weight": 0.2175323095042057,
+    "model.layers.25.self_attn.q_proj.weight": 0.3725469741016874,
+    "model.layers.25.self_attn.k_proj.weight": 0.2200977071965961,
+    "model.layers.25.self_attn.v_proj.weight": 0.21214508679422733,
+    "model.layers.25.self_attn.o_proj.weight": 0.2847839740450217,
+    "model.layers.25.mlp.gate_proj.weight": 0.20592131838908584,
+    "model.layers.25.mlp.up_proj.weight": 0.2360080801409067,
+    "model.layers.25.mlp.down_proj.weight": 0.2254872442603931,
+    "model.layers.26.self_attn.q_proj.weight": 0.29912487991430387,
+    "model.layers.26.self_attn.k_proj.weight": 0.24683449131535237,
+    "model.layers.26.self_attn.v_proj.weight": 0.22036257493601438,
+    "model.layers.26.self_attn.o_proj.weight": 0.49163184010905747,
+    "model.layers.26.mlp.gate_proj.weight": 0.21047084010011508,
+    "model.layers.26.mlp.up_proj.weight": 0.23982378019209094,
+    "model.layers.26.mlp.down_proj.weight": 1.5926866497111,
+    "model.layers.27.self_attn.q_proj.weight": 0.30738058518955175,
+    "model.layers.27.self_attn.k_proj.weight": 0.21515237154609304,
+    "model.layers.27.self_attn.v_proj.weight": 0.20489285608581229,
+    "model.layers.27.self_attn.o_proj.weight": 0.2707589232687866,
+    "model.layers.27.mlp.gate_proj.weight": 0.22220153630162612,
+    "model.layers.27.mlp.up_proj.weight": 0.24226583712139393,
+    "model.layers.27.mlp.down_proj.weight": 0.3600799960313628
+  },
+  "mask_hex": "400dff81ffff7f40ffffffc0401000000000000000000000000000082150000035feff75ffdffd9adefcd3bffffd7fd9ffdbbaf5dfe5fedbff7e7bcffdd72efd875e67f6ffe72b6cfafb9cf9e77340dc6fbff749ebf606cafce33bec32f4c716e77251bb3ffdd577b601e1b264753b5bce4be82fae7f340ab507b10a4281992d02df655f93c27ddd3187514f6182cb1da9918e9ef137a518c547c262506b4ac9d02c331a1190268b75cb77bfb89c52487fd28796b24030715473ef842fd143d9f70612c097bede3fb7a7beb2f18c39fd1126702240b06c90ef9480e0c40bf31a7090d1e28801636d035ab3ef039646c73d14c71ac1f5c5416e94386686d24040a5ae82a077a04c21b271082343b4b5e6a6ca04846482480348e6c1f2a189104c4f0506517e1a3879031b0acc9af98ce6f049649581e489122ba24a4e22008a20a706e4da0212957cd0d98049ccaec46a4ad4a1a7518aa0b28607a63f961e3706994102cd408914ea1ec0c038280e48e048c832d50a3e25c921780445f2831d60c8ed5c0c0a4f388a39633a7e3510880f89e4e80cb2c4f114f38554540dcd412033453785bfd4e560f21669045c9648094d484a181ce500888321d047587402160722631490d6555c322a1c80cf37444405c6f9b3606c2348913144a1906203a0e525875964cf34482b00f4b0ce3551a3ba48da0018c650d1234c20f04013611c048a7baa9b11449ea0909a4b5058104f7d0fca021dcfa325806b01c08c6841c224f112308c8b4138192c1a06860b1003192a20c58e21182cc46306a4412d6310030b184cdd28200512b0075084ac2922c5f9f89f1aa8591c3547202cb074c0039443a04d0187180e4deb2843d0c85202a6cd909d50087483348800a6503136a88b91b21017160005404416c20d1210a8a2e18620202c6627c8261312911a30081f021690140ce5148038a40241a6c8d1628183236a645f6124da234049289240490ad802630c03ad9a13031a604e2ea0028ada709b212d07128c00050329009184d0a08a033063b8004021e002204aec975c8aa8743046c658ca12040a203c10b51c2cd2840b609169810067d1e9148096063505c50112534203170a180ca84a050212a20fc01a4c5a0a464422047109632d09e9a044c2bd30440041c4123fcb4a08c1330582188af814251456452f677c027c07d64085667c4094a90d10a00f9a40b82ce094520726005e206151d496b26f0067d5164284108400a9013d3401191100a91453e84b8849c50727a15a6a70c2e059404508314005400900fd186cc8040a000a0c216d94c120c116002d080e0630f02080a931803002800480807b9810331688a6a1112d3443293ca694600482a90aa03d80400ce19844b581980044748a1340331ec9191a40490f46d59d00c02e27201e80911004554033bc083c4144104cd1a04614d53206aa2208511764603572690c049c2826949480b04c4e26628560b0141e615070102291200da518c0cdcac0020a009412ac46253208708d44a4410401588722e44d2082126c22cc4cc40866cc43028836492024231060a8f1214109415281102418092025e1a1901088108b9102cc3ea32590c142203633602c0437401303a26f0051360d1a53003838001b1358900a51087423cc1a41207b42791e810000988110014903040012102242100248a0a815509b0886009a048e0111c10338d812324bd041c02035c49000421d642045881082340bd6b9ce030089a060aea001422100a2285010308003008918925807282119880b11300aae3b12041538838ba0087081160e0020400420000003898190c0474089092698c2d2a4ce25830c94a48842098d63041e000c42217c10800945229015d0cb0ad018017f38185d472989a06201039c7818a11146440cb601022940bc95a6924069084803022e99389033008656c8400074c80042150205028250460b0489855014a80804343a1040c0140c410119981072880242817a16045164e764b101d8886150014002e0d602cc44006035207c891158682aff2051113010659e60c0c6024a0249e10010841690840002118c24c08a20c30a511400278a0809002e08020522c4c4813aa20000632900221390ca040358208e0a48040400a253180927830004709848402100c099651a413020a88281446458006c0d00400001393a361080e8042aa02110059a813485a420aca28801070d010103d8c6c40c01a0491005e408480822bd49067010a09988049045847240278404824503562101d0c9242a624350021350040400034400810160d2c40c7a03002a80c23ad4c141044a2046029c4a20728a0ba00063026b8028d0884ae288182080d1c840006512016842054802602d34004c094e1f861284a020700288122021100a401047515890812220eb002240000002304914014012a330c033890b3ab01d0064223084041812008989070004072000230d2400120801041411440990700022e25d8c35144107428c2400a0a0a0001084060cf044225548008c0600484042841140410c3008e02022811a30620280a6e308b8a01102000948884120040c042a2ac200510a0b10c8045a1040a610a200e16e0410092000018041b3c90d2409a040e40d1c84600481100442a012006a2008b8000d01000255010100900413140167000003436d02b900800f004011a192004043025088815000422602830108000c080080040288c20100201144a0802d130501115184a10006002108330140000104f21540244000420881002404041940000400085508116071627542802000061802420005043850101042200b1020308908a22430409ea0090697608025a046108401800820732a05d8008ae100402205450002424000002032040001200f1802211a1831508002252934088d00100080010450c824104001003b0200809010808412015820000e324410d1280210a018e034100034211214480010d40010a14190610060506414011000151001ac284642ac1a888100001210804220200220b05000085102601631019008284204084c010288200c8840a82004494028408280b94282210851021000041410c95298910312a0840280223008120050211c9211404800008888000000880001050204b190010018041009359780000202000d820000121097e0201268390001216060110140000070009002111201400100640083842100804c0a02008a20800000842a130209a051c4104000b28118000a200004123c09785f08009042883200c39838088261040c80080e08468808408008201000aa0410111540104190819040804c06000de5086844501082e4004602050690084408401000080412185470a0c204f0521040001046201403028100c00c192200044009440082002c040840080611180150000102101061ca2010861820258006040152440861400018020006c8c210480000846002304e8314201a30000000080100400c0a802000000a1000048011502c04584a810000000001104024080024122446000c8030080308401000008890080094250cc42000600000003400501000005480114440200010180090001009000200400800510845090028110080010038988000001200094474080100c11000022628000004a0008008000040080000070e401908009002400100001090692100841010200400721040001000000c80400288000108308625cc120008a0584080080000000084216000200008250218000011080000800004408001500a0103111001080208000200200400200000100300201402002410064c40a0200040004818028200a0340013604220240012040020c0ba8000410180810200000001240101000220a00b000218008080040000001000100008430000000450000600890288812504010240440020000d141001040008083a0011200004400400a1c000004004480008280080000820294000640640840200000101084020021a1620024302008008b4420038100421100060a220420082007004804040068019002816100040250800098152da40601a022520400406315410080c28011001000202814800000521200420004000185080200410407003000124a0008001801104200900411203401442010a8400240a000101000002020002080028418404810000014c00201840000330050070010820400010a40411090444004004000c400084020040000800020a1004480008ac802010000901010000030880000409003200021800000000000690006000110002024098021a2090d00020810048202008840208000104808060021040008000408000c2040580008084084208040414140a4c7c11a09010300000003104000000354020040000891000108081090000010808001305080020084200880008004022082200002011020a004640438012010000200024040202800848a050800148800040000408400180a000050800a902400044020000080008018000000000000080800000030010083800600320010000030140003000082080000020840200884000100800900ae18110220220500022002088200408240805008106000060404000000481084308000800110000020600000081000800021402098400008400804114a000000020029200008120001142410000018402c014020000800100000600059000081000460000020010000044c0800002001000220104010005000802080010128004a4002000001452440010000088000801004280280100000000010820009020401492080800440801000020048c000880410098065000200020002000001000000000400184800010101020008800040101120a2c004005c0008004408201050020000200800310023000c120100001801028400000000000240041000800200020400000800200200410820000080808010004002000081000000401088800c250000a00500004000008029000011400000a0808810000001100000012401000a0028400880081002004c002c220000004a40890410120000080000000030002d00008000124002200840080044001802a8100000018201040200a00040000090040001200001a0000010000016440410000000001088102000000850000a03200008102004000040044001020008000060000008a00000002910020884020102400000850005004000001404010020400000000080e0221020040d4001020004000241840200002010050000024800010800274000060020804400080a0000800128000120112000411028308004000001000018229902020000020840819000100004040000004000001041401000180022200100000084880002010c000120040100053002000220000002200000004004002003040200000000000100000000002100082600000000483200200001048002024201040400080400000000c04104002601000001080100040023200860010549300001011820240004040800213082090401010000048000088100000010002040a000000000000040002010011a20001200800006001000d5005210080100018820000000000100000c8102090800004000808000000000001000023000000880000002004000000044000000000000020000000048000010008008500800062000080000000120048c81010282010118000000080010000000000800000000080480800810a22000200800000042000009080100000000014000c40080000200000004000008004800200414000008c00000400000000440001080100000010840001028000200000004020280001002100002040008800800008000000000081000000000200000800400000202400050004400002000200104001100000100000400420004800001000080000220400001010000000c0402000200800004060000002c2240400010002c0800051000104000402102000000040010180048010181000808100a92020040020000208000104000101a20001800201008000000004000100002002200000440000100000014012000800022000060200100000002089106000020000024000000001080211000080200000091184000000000000008004000100200000002400004000220008000000201002400020000002000000000004800000000408000000000110000002080404000880800000000000000004010000200200000080800000c10001094200100010000000000010000200000080009110000041000808301000000000000100400000400108000001a4400800100082000400a000000020002000000000002010000802000004000180004002202200000010008110000140048000000000000400204000000004280000100a000000000100400008000044000194090110000000080000402c08000081000000081000001000b4000000004800820010000a808100440000000040a00000008020000000040004000000004a0002000002800000020000000000000420080140000000000020004520110080010200000010040002060000000200000400000020000001000004080080008000040400540000002020000600010524000180000081600000000080400001040080080840000004000000100040084000000100000001000000000040a00100000001000080000000000000820000204000140002010000000040100000008018000000100000200108010240600000103000000000080001218000800000000000000080008000104000000000008000100000000200001010120100000080084040502008020000222100c0050000000008180000000000000002000000008002000010000801000000000000000050000080000001008400000108242000000000080000000002002000000080100100000000000200100100000080800804000000000020088000400000001000000000010000000000400000800040000000000002808100040000080000040000240010000000000080000200080101002000004000000022310000000840000000000000000000000c0c00080000200400000000200000000080000000000080000000000000000000020000000080000400090080080024000400000201000000000000000002c04000042000000040900004800000180000000000080840000000020008008002400000000000020040000000000c00000080100000000200200080000000000800002020080024000000084004100000100100020020000000000420000000000400010000810c00001040200000050000202000000000000800012000200040100014000000040000000008080000000000000000010900000000080000800000000100000020000000000020000000120000000000080180000000000140004080000040000004000200200a000000000000020000000080805400000000000009000082900200010000000080200080020000000000100000002200c00000000000000040000200048481040400012800800200000040000108200400000001004000000000000000001000020000000000001402000000010000021000000100000a000000800002009021008410282000000000004000000200000011400a000000a000008200040000c000440000000000400018000000010400000000080200000000208120800000108000000001000000000800031000000100000020100401000104050000000001080000000860000c1010000080000010000100800800010200000000290010000000000000000000000000000000000000026008000000000000000000200000001000000401800800005000009000000000000300010000000000010000080100020020000000000121150200200008000a002000000000000200002000100000000000000000000000000000000000000200000800008000010000080030000000000000000000105000800000040400000800002000c0000000012004020000000000010002000008000000000000200000080000008004400000000000000000000000200000000000000002004000004020000000000000400000000000000040000000000000000000100040100000081000000008000000000010000008000004000000001005004000000408000000000000001000140000000000000000000040200000001000000200000000000410001000000000000050000002000000000000040004000240000100000000000002000000000000200000220030040000200000000000000400000240200000000000000000080002800004000000000000006020000000100000000000022000000000800040040080000000004008001040000800000000020000010000000000400220208100000000000000001040000000000000000004000000200100000000020000000042000000400400000400000000008000000008000040000000000000000000880000000000080000020000002200020008200000000000c0000000000000000010200000a2004300000000004020000002000000000000200001000800000000408000000000000000008000100000000000000000000010000000000010008000050000080000000001000000001002000400020000000400000000014000000000000000400000800000800000000180040400000000000008008004001011800040001029001400000100018000008100001000000001080000000400002000002000090200101000000000000080000001000104020800020010100200080000000000008010000000201000000004000800000000801000000400080200000000010090004000200800001000000180000000000000000000000000000000000000011000000202000220900000000008000204000800040000080000000081010000000000000000000280000012000000000008001000000000400000000000400010000000010000000000000040000000100010202300000008000044000008000000008000202040000004000000000000000000001000000000000c0000000010020020000000100100000000040000000000000280002000200000200000000000100001000802000000040800000000000008000000000000000228000000000000000000201000010000100000000000000000000b0001049500000000004004000020000000000020000000800008000000401400100000000000000000010000000800010000000000000000020000000000200000100000000000000000004040000000000000000000000000080000000000000000840002000000000000000000000014c0008010000000020048020000000000001000000000800001000000000800000008000000000000000040000000000000000020000000000080000040000010000020002000000000000000004800000000400000400800000008008081000010000000800000000000000000040000010000000000000000000000100100000000040000000000000000000000000188000000000000018000000000100000000000010000400000000000004000000000000000800000a00000084000000000000000000000004000000000000000000000000000000000000100000001000000000000000000a08000000000084000000800001400401000042000000000000000000000000000000000002000000400020000000142000004000000000000010000000400000000008000000000000a0000000000000000000001000000020000000000000000000000000000000000020000000000100008100000000004000000000000000000000000100000081400040000c000000000000003000040000000006081000100000000040000000000000040000000040000000040000000000000000000000000000c00000000100000400000000000000050000000000000002000000000000000000000024000000086001000000000000200000008000000408000000000400400004000000008010090000000000020000002040000000000000000000040000020800000000200010000000000000000002410000402810000000000000000004000020000000000000000000000000008000000000000000000040000000000004000000800000000000002000000000000000000000008000200000000000400000002000000200000000000000000008000000000800010000004000000010000000000000000000040000000000080004102008010000000004000001800000001000021000000000000002020000000011100000000000000000000100000000100400000000000000000000000000000000020000040000000008000000402004001020000000000000100200000000000024104000000000000004000000060000002000000001000010000400400000000000000400000000080000000080000000000400008000000000802000000201100002000000008000000000000100000000000200000000000020010000000000092100000000020000000000000000000000000001000000000400000040000000000000000000000081100000000000000000000140000020000000000000410000000000000000000040000000000000000004020008000000000020000000000000000000010080000800500000000000110000020000050000040800000000002008000804000000000000202000000000000000000000080000000000000000090010100400000000000006000008000000020000000000000000002000000008000800000400000000050800000288000000000000010000000000000000000000000000100004030000002000000800000042000010100000000000000000000008000000000000000000020000000000000102000000000400000000000008000000400000000000000008000000000202000000000000100000000000000000000000000000000800000000000000000000000000000000000000000000000000010000020000000000000800110000000400010000080000000000044000000000000000000423080000040000000000000000000000000000000002000000000000006000440000000000000000002000000000000000000000010000000010000000008000200000000000000000008000000001000000400000004001180000080001000000000000008000000000000000000010400000000000000000000000000000000800000000000001000000000000000020000000000000000000004402000000000000000000000000004005000000000000000000000002000400000000000000000800800000002000028400010000000001000010000000004080000000000008008000000000000010000000000002000000040000000008800000000000002000000000001000400000000000000000000000000000000000c000000000000000000000000400001004100040080004000020005000000000000000000000000000000004000000000000000000000000000000100000000000000000102001000000000000008000040000000000002000000000000000000000000000010000280002000000000000000000000000c004000000001100002c0000000000008000000000000000005000000000400000800400000000000200000000000000000000000000000000004400000100000000008000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000002000000000040000000800000001000084000000000000000000000000040000000000000000000000100008800000800000000000000000000000000000001000004800010000000100400000000000000000000004000000000000000000000000020000010010000000000a280000000000000004000800000000000000000000000000204000000000000000000008040020000000000000000000000000000004000001000000000000000000000000000001000000001000000000080008082000000000000000400000000000000000080008000000000000000000004000000000000000000000000202000000000200000000000000800000000040000000000008000002108000000000000000000000000000001004000000001004000000000000001000000000000000000000000000800000000000000800000000000000000000000000010080000000000000000400000100080000000000000000000000000000000000800000000000000004000000000000000000000000200200000000000000000004000800000000000000000000000000000000000000000400000000000000000000000000000180040000000000000000000000000000008000000200800000000000000000000080000000000000400400000080000000100000000000000000000000000800000000400000080000000000000200000000001000000100000000000080000000000000100000000000000000000400000008000000000000000000000000000000000000000000000000000000000000000000000000000000008000020000000000000000000000000000000000000020000000000000200000000000000000080008000000020000000000000000000000000000400000800000000000205000000000000000000000000000000000000000000210000200001000000040000000100000000000080004001000000000018001000008000008000002000000000000000040000000000010000000000000400000000000040000000000000000000000000000000000000000000020000001000010000000000000000400000000100000000010000030000000000000000000000008004010000000000000008000000000000000020000004800000020000000000000000000000000000000000000000000200000000000004000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000000000000010000000000004000000000000000000000020000000000000000000000a0000000000000000000000000000100000001000000000000022008000000000000000000000000090000000000480000000000000000004000000000000000100080000000400000000000040000000000006000000000000000000000000010000100080000000800000000000000000000000040000000000000000000000080000000000000000000000000000000010040000000000100000000000020000000000000000000000000000040000000000000000800000002000400040200020000000000000004008000000000080101020000000000000000000020000400000000000000000000000000000000000000400800000000000000000000000000000000008000000000080000080000000000100080000000000000000000000000000000000000000000000002004000000000000080000000000002000000000000000000000000008000000000000000000120000000000000000000000000000000000000000000000001000000000000000000000000400044008000040000000100000000000100005000000000400000000000028000000000000001010042000000000000000000000000001200100100000002000000000000000000000020000000000020000001000000800000000000000000000800000000200000000000000a000000400000000000000000000000000000000800000020000000000000000000000000000080000000000000000000000000c20000000000000000000000000000000001000001000000000000000000000000000040000010000000000000000000000002000000000000000000000000000020000000008000100008000000000000000000000000000000040200000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000001000000000801000000010200000000000000880005400000000000000000000000000000000000000000000000140000000000000000000000000080000000000000001400004000000000000000000000000000000020000000000040000000002000000000000000000000000000000000000000000000000000000000000000000000000004000000000c00000010000000000000000000000000000001000400000000000000000000000000200000000000000000000000440000200002000000000000000000000220000000000000000000000000000000000000000000000000004000000000000100000000000000002000000000000000000000000000000000000000000000040000000000000000010000000000000000000000000000000000000000000000000020000000000408000000000000000002000000000000000000000000000000004000000080040000000000002000000000000000008000000000000000000000000000000000000000000000000204000000000000000000000000000000000020000040000008000040000000000000000000000000000000000000008000000000002000000000000000000000000000000000400000000000000200000000040000000000080040000000000020000000000000000000040100000000000000000000000000200000000000000000000180000000200000000004000000040000002000000000000000000000000000000000000000000000000200000000000000001000000008000000000000000000000000004000020000100000000000000000000000000000000040000000000000000000000100000000000000200000000000000000000000000000000000800000000000000000000000000000000000000000000000000000000000000000000000002008000000020000000000000000000000000000000000000000000000030000000000100000000800000000000000002000000000000000000200000000000000000000000000000000000000000804000000000000000000800000020000000000000000000002000000008000000200000000100000000000000000000000000000000040000000000000000000000000000000000000000000000420000000000000000000000000000000000000000000000000000000a00000000000000000000000000000000000000040000000000000100000000000800000000c00000400000000000080200000000000440000000000000000000010000000000000010000000000000000000000000008000002000000000000000000000000000000000000000000000000020000000000100000000012000100000000000400000000002000000000000000000020000200000000000000000000000000000000000000000000000000000020000040000000000000000400000004002002400000000000000000000000000000000000000000000000000000001000000000000001000000000400000000000000000000000000000008000000000010000000200000000200000000000000000000040000000000000000000000000000000000000000000000000000000000000000808000000000000000000004000000000000000400000000040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080000000000000000000000000000000000000000000000100000000000000000000000000000000000000000080000000000008000000000000000000000000000000000000000000000000000000400000000000000000000000000000000010000000000004000000000000000100010000000002000100000000080000000000010000000000080000000000000000000000000000000000000000000100000000000000000000000000000000000000200040000000000000000120000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000004000000000000020000000000000000000000000000000000000001001000000000000000000080000000000000001000000000040000000000000000000000000000000000000000000000000000000000000020000001000000040000000000000000000000000000000000000000000400080000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000800000000000020000000020000000020010000000020000800000000000000000000100001000000080000000000000000000000000080004000000000008000000000000000000000000000000000010000000004400100000000000004000000000000000000408000000000000000000000000000000040000010000000000000000000000000000000000000000000000000200000004000002000000000000000000080000001000000000000000000200000000000100000000000000000000000000000000000010200000800000000000000000000000000000000004000000000000000000020000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000001000100000000010400000200000000000000000004000000200000000000800000000000000000000000000000000000000080000000800000000000800000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000008000000000204000000000000002000000000000000000000000010900000080000000020000402000000000400000040000000004040000000000000000000000000000000000000000000040000000000000000000000000000000000000100000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000002000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000800000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000000000000000",
+  "rows": 10084,
+  "sizes": {
+    "3": 630634424,
+    "4": 804647928,
+    "8": 1576634360
+  }
+}

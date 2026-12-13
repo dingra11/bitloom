@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bitloom-cli"
+readme = "README.md"
+authors = [{name = "Jashanpreet Singh Dingra"}]
+version = "0.9.0rc2"
+description = "Progressive Qwen model delivery and low-rank recovery"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+license = "MIT"
+
+[project.optional-dependencies]
+model = ["torch>=2.2","transformers>=4.45,<6","safetensors>=0.4.3","tokenizers>=0.20","huggingface-hub>=0.25,<2"]
+
+[project.scripts]
+bitloom = "bitloom_cli.cli:main"
+
+[tool.setuptools.package-data]
+bitloom_cli = ["*.json"]
+
+[project.urls]
+Repository = "https://github.com/dingra11/bitloom"
+Issues = "https://github.com/dingra11/bitloom/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["bitloom_cli*"]

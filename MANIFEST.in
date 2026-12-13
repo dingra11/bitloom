@@ -1,0 +1,4 @@
+recursive-include validation *.json *.py
+recursive-include examples *.py
+include THIRD_PARTY.md CONTRIBUTING.md
+recursive-include licenses *

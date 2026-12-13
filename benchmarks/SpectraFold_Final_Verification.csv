@@ -1,0 +1,4 @@
+condition,bytes,within_budget,n,original_correct,original_A,original_pct,balanced_pct,consistent_pct,pick_A_pct,pick_B_pct,pick_C_pct,pick_D_pct,wiki_tokens,wiki_nll,wiki_ppl,target_met
+reference,,False,400,363,102,90.75,88.5,86.0,24.875,25.25,25.1875,24.6875,8128,2.9217214022877296,18.573231961178223,False
+base,628914041,True,400,196,20,49.0,47.0,9.25,6.0,18.4375,71.5625,4.0,8128,3.4678895857989853,32.06899212288989,False
+frozen,630581903,True,400,349,100,87.25,87.0625,82.75,24.5625,25.5,25.375,24.5625,8128,3.204150167069401,24.634555861398724,True
