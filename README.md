@@ -1,5 +1,5 @@
 # Bitloom
-
+[![PyPI](https://img.shields.io/pypi/v/bitloom-cli?include_prereleases)](https://pypi.org/project/bitloom-cli/)
 [Research paper (PDF)](https://github.com/dingra11/bitloom/blob/main/Bitloom-Paper.pdf) · [Benchmarks](https://github.com/dingra11/bitloom/tree/main/benchmarks) · [Contributing](https://github.com/dingra11/bitloom/blob/main/CONTRIBUTING.md)
 
 Progressively download Qwen2.5-1.5B-Instruct weights at three, four and eight bits. Each upgrade reuses the verified cache. The local demo runs on CPU with synthetic weights and requires Python 3.10 or later.
