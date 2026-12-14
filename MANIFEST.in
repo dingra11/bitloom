@@ -1,4 +1,3 @@
-recursive-include validation *.json *.py
-recursive-include examples *.py
 include THIRD_PARTY.md CONTRIBUTING.md
 recursive-include licenses *
+include DIRECT.md USAGE.md STUDIO.md HUB.md MODEL-REPORT.md ARCHITECTURE.md

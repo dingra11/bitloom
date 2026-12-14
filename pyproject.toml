@@ -6,23 +6,31 @@ build-backend = "setuptools.build_meta"
 name = "bitloom-cli"
 readme = "README.md"
 authors = [{name = "Jashanpreet Singh Dingra"}]
-version = "0.9.0rc2"
-description = "Progressive Qwen model delivery and low-rank recovery"
+version = "0.11.0rc2"
+description = "Progressive weight delivery and packed CPU inference for dense language models"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24"]
 license = "MIT"
 
 [project.optional-dependencies]
-model = ["torch>=2.2","transformers>=4.45,<6","safetensors>=0.4.3","tokenizers>=0.20","huggingface-hub>=0.25,<2"]
+studio = ["gguf==0.19.0"]
+signatures = ["cryptography>=41"]
+model = ["torch>=2.6","transformers>=4.57,<5","safetensors>=0.4.3","tokenizers>=0.20","huggingface-hub>=0.25,<2"]
 
 [project.scripts]
+bitloom-hub = "bitloom_cli.hub:main"
+bitloom-studio = "bitloom_cli.studio:main"
+bitloom-gguf = "bitloom_cli.ggstage:main"
+bitloom-lab = "bitloom_cli.lab:main"
 bitloom = "bitloom_cli.cli:main"
 
 [tool.setuptools.package-data]
-bitloom_cli = ["*.json"]
+bitloom_cli = ["*.json","*.cpp","*.html"]
 
 [project.urls]
 Repository = "https://github.com/dingra11/bitloom"
+Homepage = "https://bitloom-cli.vercel.app/"
+Documentation = "https://github.com/dingra11/bitloom/blob/v0.11.0rc2/DIRECT.md"
 Issues = "https://github.com/dingra11/bitloom/issues"
 
 [tool.setuptools.packages.find]

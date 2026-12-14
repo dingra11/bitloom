@@ -99,7 +99,7 @@ def decode_codes(parts, n):
     return q
 
 
-def pack(folder, tensors, assets, info, group=64, report=False):
+def pack(folder, tensors, assets, info, group=64, report=False, *, pad=False):
     """Consume (name, numpy array) pairs once. All two-dimensional weights are coded."""
     if group not in (64,128):
         raise ValueError("Choose groups of 64 or 128")
@@ -127,16 +127,22 @@ def pack(folder, tensors, assets, info, group=64, report=False):
                 out[3].write(np.asarray(x, dtype="<f4").tobytes())
                 continue
             rows, width = x.shape
-            if width % group:
+            if width % group and not pad:
                 raise ValueError(f"{name} width {width} must be divisible by {group}")
+            padding = -width % group
+            if padding:
+                rec['storage_width'] = width + padding
+            def tile(rows):
+                a = x[rows]
+                return np.pad(a, ((0,0),(0,padding))) if padding else a
             # Distribute sampled rows across the entire matrix.
             stride = max(1, math.ceil(x.size/(1<<19)))
-            _, sample = block(x[::stride], group)
+            _, sample = block(tile(slice(None,None,stride)), group)
             books, table = learn(sample)
             for b in STAGES:
                 out[b].write(books[b].tobytes())
             for i in range(0, rows, 512):
-                scales, y = block(x[i:i+512], group)
+                scales, y = block(tile(slice(i,i+512)), group)
                 q = table[np.rint(np.abs(y)*LEVELS).astype(np.int32)]
                 q |= np.signbit(y).astype("u1") << 7
                 out[3].write(scales.tobytes())
@@ -147,7 +153,8 @@ def pack(folder, tensors, assets, info, group=64, report=False):
     meta = {}
     for f in sorted(folder.iterdir()):
         meta[f.name] = {"bytes":f.stat().st_size, "sha256":digest(f)}
-    manifest = {"format":"sf-nested-v1","group":group,"info":info,
+    fmt = "sf-padded-v1" if any("storage_width" in p for p in params) else "sf-nested-v1"
+    manifest = {"format":fmt,"group":group,"info":info,
                 "parameters":params,"files":meta}
     (folder/INDEX).write_text(json.dumps(manifest, separators=(",",":")))
     return sizes(folder)
@@ -155,7 +162,7 @@ def pack(folder, tensors, assets, info, group=64, report=False):
 
 def read_index(folder):
     m = json.loads((Path(folder)/INDEX).read_bytes())
-    if m["format"] not in ("sf-nested-v1","sf-adaptive-v2","sf-row-v3") or m["group"] not in (64,128):
+    if m["format"] not in ("sf-nested-v1","sf-padded-v1","sf-priority-v1","sf-adaptive-v2","sf-row-v3") or m["group"] not in (64,128):
         raise ValueError("Unsupported Bitloom format")
     if not set(FILES.values()) <= m["files"].keys() <= set(ASSETS).union(FILES.values()):
         raise ValueError("Unknown or missing file")
@@ -199,6 +206,10 @@ def _exact(f, n):
 def unpack(folder, bits):
     """Yield (name, shape, first row, array) for each decoded chunk."""
     m = verify(folder, bits)
+    if m["format"]=="sf-priority-v1" and bits!=3:
+        from .priority import unpack as priority_unpack
+        yield from priority_unpack(folder,bits,m)
+        return
     if m["format"] in ("sf-adaptive-v2","sf-row-v3"):
         from .adaptive import unpack2
         yield from unpack2(folder,bits,m)
@@ -213,8 +224,9 @@ def unpack(folder, bits):
                 a = np.frombuffer(_exact(fs[3], 4*math.prod(shape)), "<f4")
                 yield name, shape, None, a.reshape(shape).copy()
                 continue
-            rows, width = shape
-            if width % group:
+            rows, logical = shape
+            width = p.get('storage_width', logical)
+            if width != logical + (-logical % group) or width % group:
                 raise ValueError("Invalid group alignment")
             for b,f in fs.items():
                 lut = np.frombuffer(_exact(f,4*(1<<b)), "<f4")
@@ -225,7 +237,7 @@ def unpack(folder, bits):
                 ids = decode_codes(parts,n)
                 x = lut[ids].reshape(-1,group)
                 x *= scales[:,None]
-                yield name, shape, i, x.reshape(-1,width)
+                yield name, shape, i, x.reshape(-1,width)[:,:logical]
         if any(f.read(1) for f in fs.values()):
             raise ValueError("Unexpected trailing data")
 

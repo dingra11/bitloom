@@ -1,0 +1,44 @@
+{
+  "qwen25-7b": {
+    "name": "Qwen2.5 7B Instruct",
+    "size": 3808391072,
+    "pin": "a96b16179dc6cc9afdf0cf7a96a80c199cbd00b9be207c3465be21cb721cca5e",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/resolve/bb5d59e06d9551d752d08b292a50eb208b07ab1f/qwen2.5-7b-instruct-q3_k_m.gguf",
+    "quant": "Q3_K_M"
+  },
+  "llama-3.1-8b": {
+    "name": "Llama 3.1 8B",
+    "size": 4920739232,
+    "pin": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c",
+    "quant": "Q4_K_M",
+    "url": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/resolve/bf5b95e96dac0462e2a09145ec66cae9a3f12067/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf"
+  },
+  "mistral-7b": {
+    "name": "Mistral 7B",
+    "size": 4372812000,
+    "pin": "1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6",
+    "quant": "Q4_K_M",
+    "url": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf"
+  },
+  "qwen2.5-14b": {
+    "name": "Qwen2.5 14B",
+    "size": 8988110976,
+    "pin": "e47ad95dad6ff848b431053b375adb5d39321290ea2c638682577dafca87c008",
+    "quant": "Q4_K_M",
+    "url": "https://huggingface.co/bartowski/Qwen2.5-14B-Instruct-GGUF/resolve/05244aa5d871c661c80082a15d3bce44714d068d/Qwen2.5-14B-Instruct-Q4_K_M.gguf"
+  },
+  "qwen2.5-coder-7b": {
+    "name": "Qwen2.5 Coder 7B",
+    "size": 4683074336,
+    "pin": "1664fccab734674a50763490a8c6931b70e3f2f8ec10031b54806d30e5f956b6",
+    "quant": "Q4_K_M",
+    "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf"
+  },
+  "llama-3.2-3b": {
+    "name": "Llama 3.2 3B Instruct",
+    "size": 2019377696,
+    "pin": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+    "quant": "Q4_K_M",
+    "url": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q4_K_M.gguf"
+  }
+}

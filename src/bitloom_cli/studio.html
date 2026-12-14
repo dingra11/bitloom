@@ -1,0 +1,217 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitloom Studio</title>
+<style>
+:root{color-scheme:light;--bg:#f5f5ef;--ink:#141c1a;--muted:#52605b;--line:#cbd1c9;--on:#d5f3e6;--green:#005747;--paper:#fbfbf7}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#131919;--ink:#edf2ee;--muted:#b0bdb9;--line:#364340;--on:#1d423b;--green:#90e8c7;--paper:#18211f}}
+*{box-sizing:border-box}body{margin:auto;max-width:1300px;padding:0 4vw;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{height:82px;border-bottom:1px solid var(--line)}strong{font-size:23px;letter-spacing:-1px}svg{vertical-align:middle;margin-right:10px;color:var(--green)}small,.label,footer{font:12px/1.6 ui-monospace,monospace;color:var(--muted)}.label{letter-spacing:1.2px;text-transform:uppercase}
+h1{font-size:clamp(32px,4vw,56px);font-weight:500;letter-spacing:-.055em;line-height:1.1;margin:36px 0}h2{font-size:20px;font-weight:500;margin:0}
+main{display:grid;grid-template-columns:minmax(300px,36%) 1fr;border:1px solid var(--line);background:var(--paper)}
+section{padding:24px;min-width:0}section+section{border-left:1px solid var(--line);display:flex;flex-direction:column}
+button,textarea{font:inherit;border:1px solid var(--line);color:inherit;background:transparent;border-radius:0;padding:12px;cursor:pointer}
+button:disabled{cursor:default;opacity:.5}button:enabled:hover,button:focus-visible{border-color:var(--green)}
+#models{margin:18px 0}#models button{overflow-wrap:anywhere;display:block;width:100%;text-align:left;padding:12px 14px;margin-top:-1px}
+button[aria-pressed=true]{background:var(--on);box-shadow:inset 3px 0 var(--green)}
+.primary{background:var(--green);color:var(--bg);border:none;padding:13px 18px;font-weight:600}#load{width:100%}
+#status{overflow-wrap:anywhere;font-size:14px;margin-top:12px}progress{width:100%;height:5px;accent-color:var(--green);display:block;margin:10px 0}
+a{color:var(--green)}#messages{flex:1;min-height:250px;max-height:58vh;overflow:auto;padding:18px 0}
+article{white-space:pre-wrap;overflow-wrap:anywhere;margin:18px 0;line-height:1.65}article small{display:block;color:var(--green);margin-bottom:5px}
+#clear{border:0;color:var(--muted);font-size:13px;padding:4px}textarea{flex:1;resize:vertical;min-width:0;cursor:text;background:var(--bg)}
+#empty{margin:auto;max-width:330px;text-align:center;color:var(--muted);padding:70px 0}#empty b{display:block;font-size:21px;letter-spacing:-.6px;color:var(--ink);margin-bottom:10px}
+footer{padding:20px 0 36px}#active{overflow-wrap:anywhere}p{color:var(--muted);font-size:14px}summary{cursor:pointer}details{font-size:14px;margin:14px 0}
+@media(max-width:760px){main{display:block}section+section{border-left:none;border-top:1px solid var(--line)}section{padding:16px}header{height:66px}strong{font-size:19px}footer{flex-wrap:wrap}h1{margin:26px 0}.label{font-size:10px}}
+#plan,#prepare{width:100%}#estimate,#prepared{display:block;white-space:pre-wrap;overflow-wrap:anywhere}
+details[hidden],button[hidden]{display:none}
+[hidden]{display:none!important}
+#link{width:100%;margin:9px 0 6px;resize:none;font:13px/1.5 monospace}
+#connect{width:100%}#estimate:not(:empty){padding:14px;background:var(--on);margin-top:12px;color:var(--ink);font-variant-numeric:tabular-nums}
+#saved{display:grid;gap:8px;margin:14px 0}
+select{font:inherit;color:inherit;background:var(--paper);width:100%;min-width:0;border:1px solid var(--line);padding:10px;border-radius:0}
+#recent{max-width:100%}#forget{font-size:13px}#layout{display:block;white-space:pre-wrap;margin:12px 0}#inspect{width:100%}
+#browse,#chooseEntry{width:100%;margin-top:8px}
+#catalogList{min-width:0;margin:14px 0}#entry{max-width:100%}#modelName{display:block;overflow-wrap:anywhere;margin-top:10px}
+#publicRepo,#discover,#estimateSource,#sourceChoice{width:100%;margin-top:8px;min-width:0}
+#publicRepo{border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit;padding:11px}
+#lookupNote,#remoteEstimate{display:block;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:10px}
+</style>
+<header><strong><svg width="27" height="28" viewBox="0 0 27 28" fill="currentColor"><path d="M0 0h6v16H0zM8 4h6v20H8zM16 8h6v20h-6zM0 18h6v6H0zM16 0h6v6h-6z"/></svg>Bitloom Studio</strong><span class="label">Ollama / Local</span></header>
+<h1>Choose a model.</h1>
+<main><section><div class="row"><h2 id="heading">Model source</h2><small id="mode"></small></div>
+<form id="setup" hidden>
+<p>Paste the private link from the model owner. Connecting checks the manifest and local cache. Weights wait for your approval.</p>
+<div hidden id="saved"><label for="recent">Recent registries</label>
+<select id="recent"></select><button type="button" id="forget">Forget saved links</button></div>
+<label for="link">Registry or catalog link</label>
+<textarea id="link" placeholder="https://…/model/#sha256…" rows="3" required spellcheck="false" autocomplete="off"></textarea>
+<button type="submit" id="connect">Check single model</button>
+<button type="button" id="browse">Browse catalog</button>
+<div id="catalogList" hidden><label for="entry">Prepared models</label><select id="entry"></select>
+<button type="button" id="chooseEntry">Check selected model</button></div>
+<small id="modelName"></small>
+<details><summary>Where do I get a link?</summary>
+<p>The owner prepares the GGUF once with bitloom-gguf pack. Ask for the registry address and its trusted SHA-256 pin. A regular model page or GGUF URL won't work. See STUDIO.md for private setup.</p></details>
+</form>
+<details id="lookup" hidden><summary>Download directly from Hugging Face</summary>
+<p>List files sends the repository name to Hugging Face. Inspect reads up to 16 MiB per selected file, which can include some weights. These calls are separate from your registry budget.</p>
+<label for="publicRepo">Public repository</label><input id="publicRepo" placeholder="owner/repository" autocomplete="off" spellcheck="false">
+<button id="discover">List files</button>
+<small id="lookupNote"></small>
+<div id="sourceOptions" hidden><select id="sourceChoice" aria-label="GGUF file"></select>
+<label for="allow">Download limit in GB</label>
+<input type="number" id="allow" min="0" step="any" value="0.28" style="width:100%">
+<button id="best" style="width:100%">Select by size and precision</button><small id="fit"></small><label><input id="reuseDirect" type="checkbox"> Try reusing the last direct file</label>
+<button id="getDirect" style="width:100%">Download and open</button>
+<p>Cold installs fetch the selected file in full. The limit excludes metadata and failed attempts. Reuse needs two single files at the same revision. Check available memory and disk before continuing.</p>
+<button id="estimateSource">Inspect file layout</button><small id="remoteEstimate"></small>
+<details><summary>Model owner setup</summary><p>On this machine only. Reads the entire selected source once to create a registry. For a partial download, use a prepared catalog above instead.</p>
+<button id="buildSource" disabled>Prepare full source</button><small id="ownerLink" style="overflow-wrap:anywhere"></small></details></div>
+</details>
+<div id="models"></div>
+<button type="button" hidden id="inspect">Inspect model before import</button>
+<small id="layout"></small>
+<p id="note"></p>
+<button id="plan" hidden>Check transfer size</button>
+<small id="estimate"></small>
+<p><button class="primary" id="load" hidden disabled>Install preview</button></p>
+<div role="status" id="status"></div><progress id="bar" max="100" value="0"></progress><small id="bytes"></small>
+<details hidden id="publisher"><summary>Prepare a progressive copy</summary>
+<p>Uses about one more model’s worth of disk. The files stay on this computer. This creates a registry for future receivers.</p>
+<p id="experimental" hidden><label><input type="checkbox" id="compact"> Include Q4_K in the preview split</label><br>Experimental. Answers may be unreliable. Requires a12 or newer.</p>
+<button id="prepare">Build private registry</button><small id="prepared"></small></details>
+</section><section><div class="row"><h2>Conversation</h2><button id="clear">Clear chat</button></div><small id="active"></small>
+<div id="messages" aria-live="polite"></div>
+<form id="form" class="row"><textarea required id="prompt" maxlength="4000" placeholder="Ask the local model…" aria-label="Message" rows="2"></textarea><button class="primary" id="send" disabled>Send</button></form>
+<small>Enter to send · Shift + Enter for a new line</small></section></main>
+<details><summary>Where do the files go?</summary><p>The default cache is ~/.cache/bitloom/studio. Ollama may store its own copy. Clear chat removes this session’s messages. It keeps the model. Close the terminal process with Ctrl+C to stop Studio.</p></details>
+<footer><span>Bitloom / Private preview</span><span id="limits">Local inference</span></footer>
+<script nonce="__TOKEN__">
+const $=id=>document.getElementById(id), headers={'X-Studio':'__TOKEN__','Content-Type':'application/json'};
+let selected, items, last='', busy=false, pending=false, current=null, plan=null;
+function controls(){
+ const locked=busy||pending;
+ $('best').disabled=$('getDirect').disabled=$('discover').disabled=$('publicRepo').disabled=$('estimateSource').disabled=$('sourceChoice').disabled=locked;
+ $('buildSource').disabled=locked||!$('sourceChoice').value||$('sourceChoice').value!==$('buildSource').dataset.key;
+ const dirty=!$('setup').hidden&&$('link').value.trim()!==current;
+ $('forget').disabled=$('recent').disabled=$('inspect').disabled=$('compact').disabled=locked;
+ $('browse').disabled=$('entry').disabled=$('chooseEntry').disabled=locked;
+ $('connect').disabled=$('clear').disabled=$('prepare').disabled=locked;
+ $('plan').disabled=locked||dirty;
+ $('load').disabled=locked||dirty||!selected||!!items?.preview&&plan?.stage!==selected;
+ for(const b of $('models').children)b.disabled=locked;
+ const q=plan;
+ $('estimate').textContent=!dirty&&q&&q.stage===selected?[
+ q.profile==='compact'?'Experimental Q4_K split · Preview quality may drop':'Standard split',
+ 'To fetch   '+q.remaining_payload_bytes.toLocaleString()+' B',
+ 'Missing requests   '+q.unique_requests.toLocaleString(),
+ 'Manifest read this check   '+q.manifest_fetched.toLocaleString()+' B',
+ 'Reused from another file   '+q.reused_revision_bytes.toLocaleString()+' B',
+ 'Local GGUF   '+q.model_bytes.toLocaleString()+' B',
+ 'Extra disk up to   '+q.extra_disk_upper_bound.toLocaleString()+' B',
+ 'Allow extra space for Ollama.'].join('\n'):'';
+}
+function choose(k){
+ selected=k;
+ const staged=!!items.preview;
+ for(const b of $('models').children)b.setAttribute('aria-pressed',String(b.dataset.key===k));
+ $('plan').hidden=!staged;
+ $('load').hidden=!k;
+ document.querySelector('h1').textContent=items.file?'Import a local model.':'Choose a model.';
+ $('note').textContent=!k?'Choose a public GGUF above or connect a registry.':staged?(k==='preview'?'Downloads only missing preview data. Accuracy may drop. Keep this file for future upgrades.':'Requires a verified preview. Downloads missing refinements only. Rebuilds the exact GGUF on disk.'):'Imports a local GGUF. Use only trusted files.';
+ $('load').textContent=staged?(k==='preview'?'Install preview':'Upgrade to exact'):'Import into Ollama';
+ controls();
+}
+async function refresh(){
+ try{
+ const r=await fetch('/state',{headers});if(!r.ok)throw Error();const s=await r.json();
+ plan=s.plan;
+ $('lookup').hidden=!s.editable;
+ $('best').onclick=()=>{
+ const fit=s.inventory.filter(x=>x.size<=Number($('allow').value)*1e9&&x.rank>=0&&x.rank<=14).sort((a,b)=>a.rank-b.rank||a.size-b.size)[0];
+ $('fit').textContent=fit?'Nominal precision only. Check available RAM and disk.':'No known 4-bit or higher file fits.';
+ if(fit)$('sourceChoice').value=fit.key;
+};
+const inv=JSON.stringify(s.inventory);
+ if($('sourceChoice').dataset.items!==inv){
+   $('sourceChoice').dataset.items=inv;
+   $('sourceChoice').replaceChildren(...s.inventory.map(d=>new Option(d.label,d.key)));
+ }
+ $('lookupNote').textContent=s.inventory_note;
+ $('sourceOptions').hidden=!s.inventory.length||s.inventory_repo!==$('publicRepo').value.trim();
+ $('buildSource').dataset.key=s.estimated_key;
+ $('remoteEstimate').textContent=(!s.estimated_key||s.estimated_key===$('sourceChoice').value)?s.estimate:'';
+ $('ownerLink').textContent=s.owner_link;
+ if(s.owner_link&&$('link').dataset.owner!==s.owner_link){$('link').dataset.owner=s.owner_link;$('link').value=s.owner_link;}
+ if($('catalogList').dataset.source!==s.listing){
+   $('catalogList').dataset.source=s.listing;
+   $('catalogList').hidden=!s.directory.length;
+   $('entry').replaceChildren(...s.directory.map(d=>new Option(d.label,d.key)));
+ }
+ $('modelName').textContent=s.selected_source;
+ $('limits').textContent=(s.low_memory?'Low memory · 1,024':'Local inference · 2,048')+' context · 256 output limit';
+ const recent=JSON.stringify(s.recent);
+ if($('recent').dataset.values!==recent){
+   $('recent').dataset.values=recent;
+   $('saved').hidden=!s.recent.length;
+   $('recent').replaceChildren(new Option('Select a saved link…',''));
+   for(const link of s.recent){
+     const [base,pin]=link.split('#');
+     $('recent').append(new Option(base.split('/').filter(Boolean).pop()+' · '+pin.slice(0,12),link));
+   }
+ }
+ $('inspect').hidden=!s.catalog.file;
+ const layout=s.inspection;
+ $('layout').textContent=layout?Object.entries(layout.profiles).map(([k,v])=>k+'  '+(v.supported?v.base_bytes.toLocaleString()+' B base · '+v.saving_percent+'% deferred':'Unavailable')).join('\n')+'\nBefore manifest and deduplication.':'';
+ $('experimental').hidden=!layout?.layouts?.Q4_K;
+ if(current!==s.link){
+ current=s.link;$('setup').hidden=!s.editable;$('link').value=s.link;
+ items=s.catalog;$('models').replaceChildren();
+ $('mode').textContent=items.preview?'Progressive':items.file?'Local file':'Private';
+ for(const [k,i] of Object.entries(items)){
+ const b=document.createElement('button');b.dataset.key=k;b.onclick=()=>choose(k);
+ b.append(document.createTextNode(i.name),document.createElement('br'));const t=document.createElement('small');
+ t.textContent=i.quant+(i.size?'  /  '+(i.size/1e9).toFixed(2)+' GB':'');b.append(t);$('models').append(b)}
+ choose(s.selected||Object.keys(items)[0])}
+ busy=s.busy;controls();$('send').disabled=busy||pending||!s.name;
+ $('publisher').hidden=!items.file||!s.name;
+ $('prepared').textContent=s.prepared?'Local registry link\n'+s.prepared.folder+'#'+s.prepared.pin:'';
+ $('status').textContent=s.status;$('active').textContent=s.name?((s.selected==='direct'?s.direct_file:items[s.selected]?.name)+' · '+s.name):'No model loaded';
+ $('bar').value=s.progress;$('bytes').textContent=s.spent.toLocaleString()+' bytes fetched for last load';
+ const key=JSON.stringify([s.history,s.name]);if(key!==last){
+ last=key;$('messages').replaceChildren();
+ if(!s.history.length){const d=document.createElement('div');d.id='empty';d.innerHTML=s.name?'<b>Ready for a question.</b>Try asking for a Python function or an explanation of a physics concept.':'<b>Choose a model to start.</b>Open Ollama first. After import, your messages are processed on this computer.';$('messages').append(d)}
+ for(const m of s.history){const a=document.createElement('article'),l=document.createElement('small');l.textContent=m.role==='user'?'YOU':'MODEL';a.append(l,document.createTextNode(m.content));$('messages').append(a)}$('messages').scrollTop=$('messages').scrollHeight}
+ }catch{$('status').textContent='Studio disconnected. Reopen it from your terminal.'}
+}
+async function act(action,value){
+ if(busy||pending)return;pending=true;controls();
+ try{const r=await fetch('/action',{headers,method:'POST',body:JSON.stringify({action,value})});
+ if(await r.json()&&action==='ask')$('prompt').value=''}finally{pending=false;await refresh()}
+}
+$('sourceChoice').onchange=()=>{$('remoteEstimate').textContent='';controls()};
+$('buildSource').onclick=()=>{
+ const item=$('sourceChoice').selectedOptions[0];
+ if(item&&item.value===$('buildSource').dataset.key&&confirm('Prepare '+item.text+'? This reads the full source on this computer. Check model permissions first.'))act('build_source',item.value);
+};
+$('getDirect').onclick=()=>{
+ const item=$('sourceChoice').selectedOptions[0], limit=$('allow').value;
+ if(!item||!limit||Number(limit)<0)return;
+ if(confirm('Open '+item.text+' with a '+limit+' GB model allowance? Verify model terms and publisher first.'))
+ act('direct',item.value+':'+limit+':'+($('reuseDirect').checked?'yes':'no'));
+};
+$('discover').onclick=()=>act('discover',$('publicRepo').value);
+$('estimateSource').onclick=()=>act('estimate',$('sourceChoice').value);
+$('publicRepo').oninput=()=>{$('sourceOptions').hidden=true};
+$('browse').onclick=()=>act('browse',$('link').value);
+$('chooseEntry').onclick=()=>act('choose',$('entry').value);
+$('setup').onsubmit=e=>{e.preventDefault();act('connect',$('link').value)};
+$('recent').onchange=()=>{if($('recent').value){$('link').value=$('recent').value;controls()}};
+$('forget').onclick=()=>act('forget','');
+$('inspect').onclick=()=>act('inspect','');
+$('prepare').onclick=()=>act('prepare',$('compact').checked?'compact':'standard');$('plan').onclick=()=>act('plan',selected);
+$('link').oninput=controls;
+$('load').onclick=()=>act('load',items.preview?[selected,current.split('#').pop(),plan.remaining_payload_bytes].join('#'):selected);$('clear').onclick=()=>act('clear','');
+$('form').onsubmit=e=>{e.preventDefault();if(!$('send').disabled)act('ask',$('prompt').value)};
+$('prompt').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();$('form').requestSubmit()}};
+refresh();setInterval(refresh,900);
+</script></html>

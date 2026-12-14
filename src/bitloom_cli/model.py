@@ -36,7 +36,7 @@ def create_model(cfg, cls, torch, dtype):
     return model.to(dtype=dtype).eval()
 
 
-def fill(model, root, bits, torch):
+def fill(model, root, bits, torch, *, require_tied=True):
     params = dict(model.named_parameters())
     done = {k:0 for k in params}
     with torch.no_grad():
@@ -57,7 +57,7 @@ def fill(model, root, bits, torch):
                 done[name] += a.size
     if not all(done[k] == p.numel() for k,p in params.items()):
         raise RuntimeError("Some parameters were not fully restored")
-    if model.get_input_embeddings().weight.data_ptr()!=model.get_output_embeddings().weight.data_ptr():
+    if require_tied and model.get_input_embeddings().weight.data_ptr()!=model.get_output_embeddings().weight.data_ptr():
         raise RuntimeError("Input/output embeddings must remain tied")
 
 

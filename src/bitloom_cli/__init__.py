@@ -2,4 +2,9 @@
 from . import sfcodec
 from .cli import demo
 
-__all__ = ["demo", "sfcodec"]
+from .progressive import Bitloom
+__all__ = ["Bitloom", "PackedSession", "demo", "sfcodec"]
+from .session import PackedSession
+
+from .client import Client, Model
+__all__ += ["Client", "Model"]

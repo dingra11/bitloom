@@ -99,8 +99,10 @@ def demo():
 
 
 def dispatch():
-    parser = argparse.ArgumentParser(prog='bitloom')
+    parser = argparse.ArgumentParser(prog='bitloom',description='Use variants and prepare on the owner machine. Use plan, pull and ask on the receiver.')
     sub = parser.add_subparsers(dest='command',required=True)
+    for cmd,help_text in [('direct','Download a public GGUF or plan a selection'),('variants','List public single or split GGUF choices'),('prepare','Build a private registry from one complete variant'),('plan','Estimate a staged pull'),('pull','Install from a trusted catalog'),('ask','Run local inference through Ollama'),('studio','Open the local browser interface')]:
+        sub.add_parser(cmd,help=help_text)
     sub.add_parser('demo',help='Offline synthetic loopback test')
     for name in ('build','fetch','verify','infer'):
         p = sub.add_parser(name)
@@ -144,6 +146,16 @@ def dispatch():
 
 
 def main():
+    if sys.argv[1:2]==['direct']:
+        from .direct import main as direct_main
+        return direct_main(sys.argv[2:])
+    if sys.argv[1:2]==['studio']:
+        from .studio import main as studio_main
+        del sys.argv[1]
+        return studio_main()
+    if len(sys.argv)>1 and sys.argv[1] in ('variants','prepare','plan','pull','ask'):
+        from .client import command
+        return command(sys.argv[1:])
     # Keep progress and framework diagnostics out of the machine-readable result.
     with redirect_stdout(sys.stderr):
         result = dispatch()
