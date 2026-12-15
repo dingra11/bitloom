@@ -2,9 +2,10 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 import numpy as np
-from bitloom_cli.sfcodec import (FILES, STAGES, encode_codes, decode_codes,
+from bitloom_cli.sfcodec import (FILES, STAGES, Quiet, encode_codes, decode_codes,
                      fetch, local_publisher, pack, sizes, unpack, verify)
 
 
@@ -74,6 +75,48 @@ class PrefixTests(unittest.TestCase):
                 self.assertEqual(rec["added"],[FILES[bits]])
             self.assertTrue(np.isfinite(restore(self.client,bits)["matrix"]).all())
         self.assertEqual(cumulative,sizes(self.pub)[8])
+
+    def test_interrupted_upgrade_preserves_cache_and_retries(self):
+        self.make()
+        upgrade = "/" + FILES[4]
+        requests = []
+
+        class InterruptOnce(Quiet):
+            def copyfile(self, source, outputfile):
+                requests.append(self.path)
+                if self.path == upgrade and requests.count(upgrade) == 1:
+                    # The server has already advertised the full Content-Length.
+                    data = source.read()
+                    outputfile.write(data[:len(data) // 2])
+                    self.close_connection = True
+                    return
+                super().copyfile(source, outputfile)
+
+        def snapshot():
+            return {p.name: p.read_bytes() for p in self.client.iterdir()}
+
+        with (
+            patch("bitloom_cli.sfcodec.Quiet", InterruptOnce),
+            local_publisher(self.pub) as host,
+        ):
+            fetch(host, self.client, 3)
+            before = snapshot()
+            requests.clear()
+
+            with self.assertRaises(ValueError):
+                fetch(host, self.client, 4)
+            self.assertEqual(requests, [upgrade])
+            self.assertEqual(snapshot(), before)
+            verify(self.client, 3)
+
+            retry = fetch(host, self.client, 4)
+            self.assertEqual(requests, [upgrade, upgrade])
+            self.assertEqual(retry["added"], [FILES[4]])
+            verify(self.client, 4)
+
+            requests.clear()
+            self.assertEqual(fetch(host, self.client, 4)["delta_bytes"], 0)
+            self.assertEqual(requests, [])
 
     def test_damaged_upgrade_leaves_lower_tier_usable(self):
         self.make()
